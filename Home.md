@@ -103,7 +103,7 @@ int main()
 ```
 
 
-설명
+###설명
 - &n은 n의 메모리 주소를 의미함
 - &n +1(포인터 연산) -> n의 주소에 sizeof(int)만큼 더한 주소를 의미함
 - n +1은 그냥 정수 덧셈 결과임
@@ -168,6 +168,130 @@ Hello False
 - 두 개의 if문을 이용하여 조건을 각각 검사하는 예제 
 - if와 else 사용X -> 독립적으로 조건을 확인하는 방식임
 - cf) 두 조건은 서로 반대되는 관계이므로 if+ else 사용 가능
+
+
+## 코드 7
+```
+#include <stdio.h>
+int main()
+{
+	int a = 10;
+	int b = 20;
+	if (a < b)
+	{
+		printf("Hello True\n");
+	}
+	else
+	{
+		printf("Hello False\n");
+	}
+}
+
+```
+
+### 결과 
+```
+Hello True
+```
+
+### 설명
+- if~else 조건문을 사용한 기본적인 비교 예제
+- 변수 a<b는 참(True)이므로  "Hello True"가 출력됨
+- else는 실행되지 않음
+
+## 코드 8 
+```
+#include <stdio.h>
+int main()
+{
+	switch (2)
+	{
+	case 1:
+		printf("Hello : %d\n", 1);
+		break;
+	case 2:
+		printf("Hello : %d\n", 2);
+		break;
+	case 3:
+		printf("Hello : %d\n", 3);
+		break;
+	}
+}
+```
+### 결과
+```
+Hello : 2
+```
+
+### 설명
+- switch문을 사용하여 정수 값에 따라 분기하는 구조
+- switch (2)->  case 2: 로 이동 
+-출력: Hello  : 2
+- break ; 를 만남 -> case 3 실행 X 
+
+
+## 코드 9 
+```
+#include <stdio.h>
+#include <conio.h>
+int main()
+{
+	switch ( _getch() - '0') //키보드 입력 대기 - '0'<<
+	{
+	case 1:
+		printf("Hello : %d\n", 1);
+		break;
+	case 2:
+		printf("Hello : %d\n", 2);
+		break;
+	case 3:
+		printf("Hello : %d\n", 3);
+		break;
+	default:
+		printf("default\n");
+		break;
+	}
+}
+```
+
+### 결과 
+``` 
+```
+-문자 1~9 입력시 숫자 1~9로 변환
+
+### 설명 
+-_getch()로 키보드에서 숫자 키를 입력-> 해당 숫자에 따라 실행되도록 만듦
+* _getch():  한 문자를 입력-> 화면에 표시 X 
+-'0' 문자를 뺌 -> 입력된 문자-> 1,2,3을 정수 1,2,3 로 변환
+-따라서 숫자 키를 입력할 시, case에 맞게 분기됨
+
+##코드 10 
+```
+#include <stdio.h>
+int main()
+{
+	for (int i = 1; i <= 5; ++i)
+	{
+		printf("Hello\n");
+	}
+}
+```
+
+### 결과 
+```
+Hello
+Hello
+Hello
+Hello
+Hello
+```
+
+### 설명 
+- for반복문을 사용하여 "Hello"를 5번 출력
+- int i = 1 -> 반복 변수 i를 1로 초기화 
+- i <= 5-> i가 5이하일 동안 반복 
+- ++i-> 반복할 때마다 i를 1씩 증가 
+- printf("Hello\n");-> 반복될때마다 "Hello" 를 출력 
 
 
 
