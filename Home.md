@@ -528,5 +528,6 @@ sum = 6
 ```
 
 ###설명 
+-[image](https://github.com/user-attachments/assets/3cfcde27-8505-4b2c-b6a6-493d930d0c47)
 
 
