@@ -1,7 +1,7 @@
 # 내용정리
 
 ## 코드 1
-```
+```c
 #include <stdio.h>
 int main()
 {
