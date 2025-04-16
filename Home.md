@@ -26,7 +26,7 @@ int main()
 - 직접 값 입력-> 실시간 계산-> 변수 사용-> 결과를 변수에 저장해서 출력
 
 ## 코드 2
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -44,7 +44,7 @@ int main()
 - sizeof 함수: sizeof()의 괄호 안의 값이 몇 바이트 인지 묻는 함수이다. 
 
 ## 코드3 
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -85,7 +85,7 @@ int main()
 
 
 ## 코드 4
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -111,7 +111,7 @@ int main()
 
 
 ## 코드 5
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -139,7 +139,7 @@ Hello True
 if (1)-> 참, if (0)-> 거짓, if (-3)-> 참
 
 ##코드 6
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -171,7 +171,7 @@ Hello False
 
 
 ## 코드 7
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -200,7 +200,7 @@ Hello True
 - else는 실행되지 않음
 
 ## 코드 8 
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -231,7 +231,7 @@ Hello : 2
 
 
 ## 코드 9 
-```
+```c
 #include <stdio.h>
 #include <conio.h>
 int main()
@@ -266,7 +266,7 @@ int main()
 -따라서 숫자 키를 입력할 시, case에 맞게 분기됨
 
 ##코드 10 
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -295,7 +295,7 @@ Hello
 
 
 ##코드 11
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -322,7 +322,7 @@ Hello : 5
 
 
 ## 코드 12
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -356,7 +356,7 @@ int main()
 
 
 ## 코드 13
-```
+```c
 #include <stdio.h>
 #include <conio.h>
 int main()
@@ -381,7 +381,7 @@ int main()
 
 
 ## 코드 14
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -411,7 +411,7 @@ int main()
 
 
 ## 코드 15 
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -447,7 +447,7 @@ even : 10
 - i는 1씩 증가하며 10까지 반복
 
 ##코드 16 
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -486,7 +486,7 @@ even : 10
 
 
 ##코드 17 
-```
+```c
 #include <stdio.h>
 int main()
 {
@@ -528,6 +528,126 @@ sum = 6
 ```
 
 ###설명 
--[image](https://github.com/user-attachments/assets/3cfcde27-8505-4b2c-b6a6-493d930d0c47)
+1.  첫 번째 for 루프 – 홀수/짝수 구분 출력
+- 1~10까지의 숫자를 홀수와 짝수를 나눠서 출력 
 
+
+2. 두 번째 for 루프 – 누적합 출력 
+- sum은 누적합을 구하는 변수 
+- "덧셈을 하기 전의 값"을 출력
+
+cf)
+sum = 0 → 출력
+
+sum = sum + 1 → sum은 이제 1
+
+다음 반복에서 출력: sum = 1
+
+이런 식으로 이전까지의 합이 계속 출력됨
+
+ 
+##코드 18
+```c
+#include <stdio.h>
+int main()
+{
+	for (int i = 1; i <= 10; i = i + 1)
+	{
+		if (i % 2 == 0)
+			printf("even : %d\n", i);
+		if (i % 2 == 1)
+			printf("odd : %d\n", i);
+	}
+
+	int sum = 0;
+	for (int i = 1; i <= 10; ++i)
+	{
+		printf("sum = %d\n", sum);
+		sum = sum + i;
+	}
+}
+```
+
+###결과 
+```odd : 1
+even : 2
+odd : 3
+even : 4
+odd : 5
+even : 6
+odd : 7
+even : 8
+odd : 9
+even : 10
+sum = 0
+sum = 1
+sum = 3
+sum = 6
+sum = 10
+sum = 15
+sum = 21
+sum = 28
+sum = 36
+sum = 45
+```
+
+###설명 
+-  두 개의 for 루프를 사용
+-> 첫 번째 루프
+1. 1~10까지의 숫자를 홀수/짝수로 구분해 출력
+
+2. 1~10까지의 합을 누적하면서 중간 상태를 출력
+
+-> 두 번째 루프 해석 (누적합)
+- sum에 더하기 전의 값을 출력
+=>> i를 더하기 전의 누적 상태를 출력한 것. 
+
+## 코드 19
+```c
+#include <stdio.h>
+int main()
+{
+	for (int i = 1; i <= 10; i = i + 1)
+	{
+		if (i % 2 == 0)
+			printf("even : %d\n", i);
+		if (i % 2 == 1)
+			printf("odd : %d\n", i);
+	}
+
+	int sum = 0;
+	for (int i = 1; i <= 3; ++i)
+	{
+		sum = sum + i;
+	}
+	printf("sum = %d\n", sum);
+}
+```
+
+###결과
+```
+odd : 1
+even : 2
+odd : 3
+even : 4
+odd : 5
+even : 6
+odd : 7
+even : 8
+odd : 9
+even : 10
+sum = 6
+```
+
+###설명 
+1. 홀수/ 짝수 출력(1~10) 
+- i % 2 == 0이면 짝수 (even)
+
+  i % 2 == 1이면 홀수 (odd)
+
+=> 순서대로 odd-even-odd-even... 출력됨
+
+2. 누적합 계산
+-sum에 1 + 2 + 3을 누적한 후 출력.
+-> 결과 : sum = 6
 
