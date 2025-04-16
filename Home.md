@@ -446,4 +446,87 @@ even : 10
 - i % 2 ==1-> 홀수
 - i는 1씩 증가하며 10까지 반복
 
+##코드 16 
+```
+#include <stdio.h>
+int main()
+{
+	for (int i = 1; i <= 10; i = i + 1)
+	{
+		if (i % 2 == 0)
+			printf("even : %d\n", i);
+		if (i % 2 == 1)
+			printf("odd : %d\n", i);
+	}
+}
+```
+
+###결과
+```
+odd : 1
+even : 2
+odd : 3
+even : 4
+odd : 5
+even : 6
+odd : 7
+even : 8
+odd : 9
+even : 10
+```
+
+
+###설명 
+-for (int i = 1; i <= 10; i++): 1부터 10까지 반복
+
+-i % 2 == 0: 짝수인 경우
+
+-i % 2 == 1: 홀수인 경우
+
+
+
+##코드 17 
+```
+#include <stdio.h>
+int main()
+{
+	for (int i = 1; i <= 10; i = i + 1)
+	{
+		if (i % 2 == 0)
+			printf("even : %d\n", i);
+		if (i % 2 == 1)
+			printf("odd : %d\n", i);
+	}
+
+	int sum = 0;
+	printf("sum = %d\n", sum);
+	sum = sum + 1;
+	printf("sum = %d\n", sum);
+	sum = sum + 2;
+	printf("sum = %d\n", sum);
+	sum = sum + 3;
+	printf("sum = %d\n", sum);
+}
+```
+
+###결과 
+```
+odd : 1
+even : 2
+odd : 3
+even : 4
+odd : 5
+even : 6
+odd : 7
+even : 8
+odd : 9
+even : 10
+sum = 0
+sum = 1
+sum = 3
+sum = 6
+```
+
+###설명 
+
 
