@@ -77,8 +77,8 @@ int main()
 ### 설명
 - 다양한 기본 자료형의 크기 출력하여 sizeof연산자의 동작을 확인
 1. char -> 1byte(바이트)
-2. int -> 2byte(바이트) 
-3. short, float-> 4 byte(바이트) 
+2. short -> 2byte(바이트) 
+3. int, long , float-> 4 byte(바이트) 
 4. long, double-> 8ybyte(바이트) 
 
 
